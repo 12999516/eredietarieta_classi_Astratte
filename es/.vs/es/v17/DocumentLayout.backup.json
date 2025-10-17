@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|c:\\users\\sebas\\desktop\\interfaccie_classi_astratte_2\\es\\es\\cdrawablecircle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|solutionrelative:es\\cdrawablecircle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|c:\\users\\sebas\\desktop\\interfaccie_classi_astratte_2\\es\\es\\idrawable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|solutionrelative:es\\idrawable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|c:\\users\\sebas\\desktop\\interfaccie_classi_astratte_2\\es\\es\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|solutionrelative:es\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|c:\\users\\sebas\\desktop\\interfaccie_classi_astratte_2\\es\\es\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|solutionrelative:es\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|c:\\users\\sebas\\desktop\\interfaccie_classi_astratte_2\\es\\es\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|solutionrelative:es\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|c:\\users\\sebas\\desktop\\interfaccie_classi_astratte_2\\es\\es\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5931B16-C36E-45D2-B392-222688BA6525}|es\\es.csproj|solutionrelative:es\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CDrawableCircle.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\CDrawableCircle.cs",
+              "RelativeDocumentMoniker": "es\\CDrawableCircle.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\CDrawableCircle.cs",
+              "RelativeToolTip": "es\\CDrawableCircle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:56:18.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDrawable.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\IDrawable.cs",
+              "RelativeDocumentMoniker": "es\\IDrawable.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\IDrawable.cs",
+              "RelativeToolTip": "es\\IDrawable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:53:31.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\rectangle.cs",
+              "RelativeDocumentMoniker": "es\\rectangle.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\rectangle.cs",
+              "RelativeToolTip": "es\\rectangle.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswBwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:35:39.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "circle.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\circle.cs",
+              "RelativeDocumentMoniker": "es\\circle.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\circle.cs",
+              "RelativeToolTip": "es\\circle.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:35:28.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "shape.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\shape.cs",
+              "RelativeDocumentMoniker": "es\\shape.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\shape.cs",
+              "RelativeToolTip": "es\\shape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:32:00.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\Program.cs",
+              "RelativeDocumentMoniker": "es\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\interfaccie_classi_astratte_2\\es\\es\\Program.cs",
+              "RelativeToolTip": "es\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:31:20.397Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
